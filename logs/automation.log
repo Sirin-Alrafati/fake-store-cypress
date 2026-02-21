@@ -1,0 +1,691 @@
+REQUEST POST https://fakestoreapi.com/auth/login
+REQUEST POST https://fakestoreapi.com/auth/login
+REQUEST POST https://fakestoreapi.com/auth/login
+REQUEST POST https://fakestoreapi.com/auth/login
+REQUEST POST https://fakestoreapi.com/auth/login
+REQUEST GET https://fakestoreapi.com/carts
+REQUEST GET https://fakestoreapi.com/carts
+REQUEST GET https://fakestoreapi.com/carts/1
+REQUEST GET https://fakestoreapi.com/carts
+REQUEST GET https://fakestoreapi.com/carts
+REQUEST GET https://fakestoreapi.com/carts/user/2
+REQUEST GET https://fakestoreapi.com/carts
+REQUEST GET https://fakestoreapi.com/carts/user/9999
+REQUEST GET https://fakestoreapi.com/carts/1
+REQUEST GET https://fakestoreapi.com/carts
+REQUEST GET https://fakestoreapi.com/invalid-endpoint
+REQUEST DELETE https://fakestoreapi.com/products/1
+REQUEST GET https://fakestoreapi.com/products
+REQUEST GET https://fakestoreapi.com/products
+REQUEST GET https://fakestoreapi.com/products
+REQUEST GET https://fakestoreapi.com/products/1
+REQUEST GET https://fakestoreapi.com/products/categories
+REQUEST GET https://fakestoreapi.com/products/category/electronics
+REQUEST GET https://fakestoreapi.com/products
+REQUEST GET https://fakestoreapi.com/products
+REQUEST GET https://fakestoreapi.com/products
+REQUEST GET https://fakestoreapi.com/products/category/men's%20clothing
+REQUEST GET https://fakestoreapi.com/products
+REQUEST GET https://fakestoreapi.com/products
+REQUEST GET https://fakestoreapi.com/products/9999
+REQUEST GET https://fakestoreapi.com/carts
+REQUEST GET https://fakestoreapi.com/carts
+REQUEST GET https://fakestoreapi.com/carts/1
+REQUEST GET https://fakestoreapi.com/carts
+REQUEST GET https://fakestoreapi.com/carts
+REQUEST GET https://fakestoreapi.com/carts/user/2
+REQUEST GET https://fakestoreapi.com/carts
+REQUEST GET https://fakestoreapi.com/carts/user/9999
+REQUEST GET https://fakestoreapi.com/carts/1
+REQUEST GET https://fakestoreapi.com/carts
+REQUEST GET https://fakestoreapi.com/invalid-endpoint
+REQUEST DELETE https://fakestoreapi.com/products/1
+REQUEST GET https://fakestoreapi.com/products
+REQUEST GET https://fakestoreapi.com/products
+REQUEST GET https://fakestoreapi.com/products
+REQUEST GET https://fakestoreapi.com/products/1
+REQUEST GET https://fakestoreapi.com/products/categories
+REQUEST GET https://fakestoreapi.com/products/category/electronics
+REQUEST GET https://fakestoreapi.com/products
+REQUEST GET https://fakestoreapi.com/products
+REQUEST GET https://fakestoreapi.com/products
+REQUEST GET https://fakestoreapi.com/products/category/men's%20clothing
+REQUEST GET https://fakestoreapi.com/products
+REQUEST GET https://fakestoreapi.com/products
+REQUEST GET https://fakestoreapi.com/products/9999
+REQUEST GET https://fakestoreapi.com/carts
+RESPONSE 200 GET https://fakestoreapi.com/carts
+REQUEST GET https://fakestoreapi.com/carts
+RESPONSE 200 GET https://fakestoreapi.com/carts
+REQUEST GET https://fakestoreapi.com/carts/1
+RESPONSE 200 GET https://fakestoreapi.com/carts/1
+REQUEST GET https://fakestoreapi.com/carts
+RESPONSE 200 GET https://fakestoreapi.com/carts
+REQUEST GET https://fakestoreapi.com/carts
+RESPONSE 200 GET https://fakestoreapi.com/carts
+REQUEST GET https://fakestoreapi.com/carts/user/2
+RESPONSE 200 GET https://fakestoreapi.com/carts/user/2
+REQUEST GET https://fakestoreapi.com/carts
+RESPONSE 200 GET https://fakestoreapi.com/carts
+REQUEST GET https://fakestoreapi.com/carts/user/9999
+RESPONSE 200 GET https://fakestoreapi.com/carts/user/9999
+REQUEST GET https://fakestoreapi.com/carts/1
+RESPONSE 200 GET https://fakestoreapi.com/carts/1
+REQUEST GET https://fakestoreapi.com/carts
+RESPONSE 200 GET https://fakestoreapi.com/carts
+REQUEST GET https://fakestoreapi.com/invalid-endpoint
+RESPONSE 404 GET https://fakestoreapi.com/invalid-endpoint
+REQUEST DELETE https://fakestoreapi.com/products/1
+RESPONSE 200 DELETE https://fakestoreapi.com/products/1
+REQUEST GET https://fakestoreapi.com/products
+RESPONSE 200 GET https://fakestoreapi.com/products
+REQUEST GET https://fakestoreapi.com/products
+RESPONSE 200 GET https://fakestoreapi.com/products
+REQUEST GET https://fakestoreapi.com/products
+RESPONSE 200 GET https://fakestoreapi.com/products
+REQUEST GET https://fakestoreapi.com/products/1
+RESPONSE 200 GET https://fakestoreapi.com/products/1
+REQUEST GET https://fakestoreapi.com/products/categories
+RESPONSE 200 GET https://fakestoreapi.com/products/categories
+REQUEST GET https://fakestoreapi.com/products/category/electronics
+RESPONSE 200 GET https://fakestoreapi.com/products/category/electronics
+REQUEST GET https://fakestoreapi.com/products
+RESPONSE 200 GET https://fakestoreapi.com/products
+REQUEST GET https://fakestoreapi.com/products
+RESPONSE 200 GET https://fakestoreapi.com/products
+REQUEST GET https://fakestoreapi.com/products
+RESPONSE 200 GET https://fakestoreapi.com/products
+REQUEST GET https://fakestoreapi.com/products/category/men's%20clothing
+RESPONSE 200 GET https://fakestoreapi.com/products/category/men's%20clothing
+REQUEST GET https://fakestoreapi.com/products
+RESPONSE 200 GET https://fakestoreapi.com/products
+REQUEST GET https://fakestoreapi.com/products
+RESPONSE 200 GET https://fakestoreapi.com/products
+REQUEST GET https://fakestoreapi.com/products/9999
+RESPONSE 200 GET https://fakestoreapi.com/products/9999
+REQUEST POST https://fakestoreapi.com/auth/login
+RESPONSE 201 POST https://fakestoreapi.com/auth/login
+REQUEST POST https://fakestoreapi.com/auth/login
+RESPONSE 400 POST https://fakestoreapi.com/auth/login
+REQUEST POST https://fakestoreapi.com/auth/login
+RESPONSE 400 POST https://fakestoreapi.com/auth/login
+REQUEST POST https://fakestoreapi.com/auth/login
+RESPONSE 401 POST https://fakestoreapi.com/auth/login
+REQUEST POST https://fakestoreapi.com/auth/login
+RESPONSE 400 POST https://fakestoreapi.com/auth/login
+REQUEST GET https://fakestoreapi.com/carts
+RESPONSE 200 GET https://fakestoreapi.com/carts
+REQUEST GET https://fakestoreapi.com/carts
+RESPONSE 200 GET https://fakestoreapi.com/carts
+REQUEST GET https://fakestoreapi.com/carts/1
+RESPONSE 200 GET https://fakestoreapi.com/carts/1
+REQUEST GET https://fakestoreapi.com/carts
+RESPONSE 200 GET https://fakestoreapi.com/carts
+REQUEST GET https://fakestoreapi.com/carts
+RESPONSE 200 GET https://fakestoreapi.com/carts
+REQUEST GET https://fakestoreapi.com/carts/user/2
+RESPONSE 200 GET https://fakestoreapi.com/carts/user/2
+REQUEST GET https://fakestoreapi.com/carts
+RESPONSE 200 GET https://fakestoreapi.com/carts
+REQUEST GET https://fakestoreapi.com/carts/user/9999
+RESPONSE 200 GET https://fakestoreapi.com/carts/user/9999
+REQUEST GET https://fakestoreapi.com/carts/1
+RESPONSE 200 GET https://fakestoreapi.com/carts/1
+REQUEST GET https://fakestoreapi.com/carts
+RESPONSE 200 GET https://fakestoreapi.com/carts
+REQUEST GET https://fakestoreapi.com/invalid-endpoint
+RESPONSE 404 GET https://fakestoreapi.com/invalid-endpoint
+REQUEST DELETE https://fakestoreapi.com/products/1
+RESPONSE 200 DELETE https://fakestoreapi.com/products/1
+REQUEST GET https://fakestoreapi.com/products
+RESPONSE 200 GET https://fakestoreapi.com/products
+REQUEST GET https://fakestoreapi.com/products
+RESPONSE 200 GET https://fakestoreapi.com/products
+REQUEST POST https://fakestoreapi.com/auth/login
+RESPONSE 201 POST https://fakestoreapi.com/auth/login
+REQUEST POST https://fakestoreapi.com/auth/login
+RESPONSE 400 POST https://fakestoreapi.com/auth/login
+REQUEST POST https://fakestoreapi.com/auth/login
+RESPONSE 400 POST https://fakestoreapi.com/auth/login
+REQUEST POST https://fakestoreapi.com/auth/login
+RESPONSE 401 POST https://fakestoreapi.com/auth/login
+REQUEST POST https://fakestoreapi.com/auth/login
+RESPONSE 400 POST https://fakestoreapi.com/auth/login
+REQUEST GET https://fakestoreapi.com/carts
+RESPONSE 200 GET https://fakestoreapi.com/carts
+REQUEST GET https://fakestoreapi.com/carts
+RESPONSE 200 GET https://fakestoreapi.com/carts
+REQUEST GET https://fakestoreapi.com/carts/1
+RESPONSE 200 GET https://fakestoreapi.com/carts/1
+REQUEST GET https://fakestoreapi.com/carts
+RESPONSE 200 GET https://fakestoreapi.com/carts
+REQUEST GET https://fakestoreapi.com/carts
+RESPONSE 200 GET https://fakestoreapi.com/carts
+REQUEST GET https://fakestoreapi.com/carts/user/2
+RESPONSE 200 GET https://fakestoreapi.com/carts/user/2
+REQUEST GET https://fakestoreapi.com/carts
+RESPONSE 200 GET https://fakestoreapi.com/carts
+REQUEST GET https://fakestoreapi.com/carts/user/9999
+RESPONSE 200 GET https://fakestoreapi.com/carts/user/9999
+REQUEST GET https://fakestoreapi.com/carts/1
+RESPONSE 200 GET https://fakestoreapi.com/carts/1
+REQUEST GET https://fakestoreapi.com/carts
+RESPONSE 200 GET https://fakestoreapi.com/carts
+REQUEST GET https://fakestoreapi.com/invalid-endpoint
+RESPONSE 404 GET https://fakestoreapi.com/invalid-endpoint
+REQUEST DELETE https://fakestoreapi.com/products/1
+RESPONSE 200 DELETE https://fakestoreapi.com/products/1
+REQUEST GET https://fakestoreapi.com/products
+RESPONSE 200 GET https://fakestoreapi.com/products
+REQUEST GET https://fakestoreapi.com/products
+RESPONSE 200 GET https://fakestoreapi.com/products
+REQUEST GET https://fakestoreapi.com/products
+RESPONSE 200 GET https://fakestoreapi.com/products
+REQUEST GET https://fakestoreapi.com/products/1
+RESPONSE 200 GET https://fakestoreapi.com/products/1
+REQUEST GET https://fakestoreapi.com/products/categories
+RESPONSE 200 GET https://fakestoreapi.com/products/categories
+REQUEST GET https://fakestoreapi.com/products/category/electronics
+RESPONSE 200 GET https://fakestoreapi.com/products/category/electronics
+REQUEST GET https://fakestoreapi.com/products
+RESPONSE 200 GET https://fakestoreapi.com/products
+REQUEST GET https://fakestoreapi.com/products
+RESPONSE 200 GET https://fakestoreapi.com/products
+REQUEST GET https://fakestoreapi.com/products
+RESPONSE 200 GET https://fakestoreapi.com/products
+REQUEST GET https://fakestoreapi.com/products/category/men's%20clothing
+RESPONSE 200 GET https://fakestoreapi.com/products/category/men's%20clothing
+REQUEST GET https://fakestoreapi.com/products
+RESPONSE 200 GET https://fakestoreapi.com/products
+REQUEST GET https://fakestoreapi.com/products
+RESPONSE 200 GET https://fakestoreapi.com/products
+REQUEST GET https://fakestoreapi.com/products/9999
+RESPONSE 200 GET https://fakestoreapi.com/products/9999
+REQUEST POST https://fakestoreapi.com/auth/login
+RESPONSE 201 POST https://fakestoreapi.com/auth/login
+REQUEST POST https://fakestoreapi.com/auth/login
+RESPONSE 400 POST https://fakestoreapi.com/auth/login
+REQUEST POST https://fakestoreapi.com/auth/login
+RESPONSE 400 POST https://fakestoreapi.com/auth/login
+REQUEST POST https://fakestoreapi.com/auth/login
+RESPONSE 401 POST https://fakestoreapi.com/auth/login
+REQUEST POST https://fakestoreapi.com/auth/login
+RESPONSE 400 POST https://fakestoreapi.com/auth/login
+REQUEST GET https://fakestoreapi.com/carts
+RESPONSE 200 GET https://fakestoreapi.com/carts
+REQUEST GET https://fakestoreapi.com/carts
+RESPONSE 200 GET https://fakestoreapi.com/carts
+REQUEST GET https://fakestoreapi.com/carts/1
+RESPONSE 200 GET https://fakestoreapi.com/carts/1
+REQUEST GET https://fakestoreapi.com/carts
+RESPONSE 200 GET https://fakestoreapi.com/carts
+REQUEST GET https://fakestoreapi.com/carts
+RESPONSE 200 GET https://fakestoreapi.com/carts
+REQUEST GET https://fakestoreapi.com/carts/user/2
+RESPONSE 200 GET https://fakestoreapi.com/carts/user/2
+REQUEST GET https://fakestoreapi.com/carts
+RESPONSE 200 GET https://fakestoreapi.com/carts
+REQUEST GET https://fakestoreapi.com/carts/user/9999
+RESPONSE 200 GET https://fakestoreapi.com/carts/user/9999
+REQUEST GET https://fakestoreapi.com/carts/1
+RESPONSE 200 GET https://fakestoreapi.com/carts/1
+REQUEST GET https://fakestoreapi.com/carts
+RESPONSE 200 GET https://fakestoreapi.com/carts
+REQUEST GET https://fakestoreapi.com/invalid-endpoint
+RESPONSE 404 GET https://fakestoreapi.com/invalid-endpoint
+REQUEST DELETE https://fakestoreapi.com/products/1
+RESPONSE 200 DELETE https://fakestoreapi.com/products/1
+REQUEST GET https://fakestoreapi.com/products
+RESPONSE 200 GET https://fakestoreapi.com/products
+REQUEST GET https://fakestoreapi.com/products
+RESPONSE 200 GET https://fakestoreapi.com/products
+REQUEST GET https://fakestoreapi.com/products
+RESPONSE 200 GET https://fakestoreapi.com/products
+REQUEST GET https://fakestoreapi.com/products/1
+RESPONSE 200 GET https://fakestoreapi.com/products/1
+REQUEST GET https://fakestoreapi.com/products/categories
+RESPONSE 200 GET https://fakestoreapi.com/products/categories
+REQUEST GET https://fakestoreapi.com/products/category/electronics
+RESPONSE 200 GET https://fakestoreapi.com/products/category/electronics
+REQUEST GET https://fakestoreapi.com/products
+RESPONSE 200 GET https://fakestoreapi.com/products
+REQUEST GET https://fakestoreapi.com/products
+RESPONSE 200 GET https://fakestoreapi.com/products
+REQUEST GET https://fakestoreapi.com/products
+RESPONSE 200 GET https://fakestoreapi.com/products
+REQUEST GET https://fakestoreapi.com/products/category/men's%20clothing
+RESPONSE 200 GET https://fakestoreapi.com/products/category/men's%20clothing
+REQUEST GET https://fakestoreapi.com/products
+RESPONSE 200 GET https://fakestoreapi.com/products
+REQUEST GET https://fakestoreapi.com/products
+RESPONSE 200 GET https://fakestoreapi.com/products
+REQUEST GET https://fakestoreapi.com/products/9999
+RESPONSE 200 GET https://fakestoreapi.com/products/9999
+REQUEST GET https://fakestoreapi.com/products
+RESPONSE 200 GET https://fakestoreapi.com/products
+REQUEST GET https://fakestoreapi.com/products
+RESPONSE 200 GET https://fakestoreapi.com/products
+REQUEST GET https://fakestoreapi.com/products/1
+RESPONSE 200 GET https://fakestoreapi.com/products/1
+REQUEST GET https://fakestoreapi.com/products/categories
+RESPONSE 200 GET https://fakestoreapi.com/products/categories
+REQUEST GET https://fakestoreapi.com/products/category/electronics
+RESPONSE 200 GET https://fakestoreapi.com/products/category/electronics
+REQUEST GET https://fakestoreapi.com/products
+RESPONSE 200 GET https://fakestoreapi.com/products
+REQUEST GET https://fakestoreapi.com/products
+RESPONSE 200 GET https://fakestoreapi.com/products
+REQUEST GET https://fakestoreapi.com/products
+RESPONSE 200 GET https://fakestoreapi.com/products
+REQUEST GET https://fakestoreapi.com/products/category/men's%20clothing
+RESPONSE 200 GET https://fakestoreapi.com/products/category/men's%20clothing
+REQUEST GET https://fakestoreapi.com/products
+RESPONSE 200 GET https://fakestoreapi.com/products
+REQUEST GET https://fakestoreapi.com/products
+RESPONSE 200 GET https://fakestoreapi.com/products
+REQUEST GET https://fakestoreapi.com/products/9999
+RESPONSE 200 GET https://fakestoreapi.com/products/9999
+REQUEST POST https://fakestoreapi.com/auth/login
+RESPONSE 201 POST https://fakestoreapi.com/auth/login
+REQUEST POST https://fakestoreapi.com/auth/login
+RESPONSE 400 POST https://fakestoreapi.com/auth/login
+REQUEST POST https://fakestoreapi.com/auth/login
+RESPONSE 400 POST https://fakestoreapi.com/auth/login
+REQUEST POST https://fakestoreapi.com/auth/login
+RESPONSE 401 POST https://fakestoreapi.com/auth/login
+REQUEST POST https://fakestoreapi.com/auth/login
+RESPONSE 400 POST https://fakestoreapi.com/auth/login
+REQUEST GET https://fakestoreapi.com/carts
+RESPONSE 200 GET https://fakestoreapi.com/carts
+REQUEST GET https://fakestoreapi.com/carts
+RESPONSE 200 GET https://fakestoreapi.com/carts
+REQUEST GET https://fakestoreapi.com/carts/1
+RESPONSE 200 GET https://fakestoreapi.com/carts/1
+REQUEST GET https://fakestoreapi.com/carts
+RESPONSE 200 GET https://fakestoreapi.com/carts
+REQUEST GET https://fakestoreapi.com/carts
+RESPONSE 200 GET https://fakestoreapi.com/carts
+REQUEST GET https://fakestoreapi.com/carts/user/2
+RESPONSE 200 GET https://fakestoreapi.com/carts/user/2
+REQUEST GET https://fakestoreapi.com/carts
+RESPONSE 200 GET https://fakestoreapi.com/carts
+REQUEST GET https://fakestoreapi.com/carts/user/9999
+RESPONSE 200 GET https://fakestoreapi.com/carts/user/9999
+REQUEST GET https://fakestoreapi.com/carts/1
+RESPONSE 200 GET https://fakestoreapi.com/carts/1
+REQUEST GET https://fakestoreapi.com/carts
+RESPONSE 200 GET https://fakestoreapi.com/carts
+REQUEST GET https://fakestoreapi.com/invalid-endpoint
+RESPONSE 404 GET https://fakestoreapi.com/invalid-endpoint
+REQUEST DELETE https://fakestoreapi.com/products/1
+RESPONSE 200 DELETE https://fakestoreapi.com/products/1
+REQUEST GET https://fakestoreapi.com/products
+RESPONSE 200 GET https://fakestoreapi.com/products
+REQUEST GET https://fakestoreapi.com/products
+RESPONSE 200 GET https://fakestoreapi.com/products
+REQUEST GET https://fakestoreapi.com/products
+RESPONSE 200 GET https://fakestoreapi.com/products
+REQUEST GET https://fakestoreapi.com/products/1
+RESPONSE 200 GET https://fakestoreapi.com/products/1
+REQUEST GET https://fakestoreapi.com/products/categories
+RESPONSE 200 GET https://fakestoreapi.com/products/categories
+REQUEST GET https://fakestoreapi.com/products/category/electronics
+RESPONSE 200 GET https://fakestoreapi.com/products/category/electronics
+REQUEST GET https://fakestoreapi.com/products
+RESPONSE 200 GET https://fakestoreapi.com/products
+REQUEST GET https://fakestoreapi.com/products
+RESPONSE 200 GET https://fakestoreapi.com/products
+REQUEST GET https://fakestoreapi.com/products
+RESPONSE 200 GET https://fakestoreapi.com/products
+REQUEST GET https://fakestoreapi.com/products/category/men's%20clothing
+RESPONSE 200 GET https://fakestoreapi.com/products/category/men's%20clothing
+REQUEST GET https://fakestoreapi.com/products
+RESPONSE 200 GET https://fakestoreapi.com/products
+REQUEST GET https://fakestoreapi.com/products
+RESPONSE 200 GET https://fakestoreapi.com/products
+REQUEST GET https://fakestoreapi.com/products/9999
+RESPONSE 200 GET https://fakestoreapi.com/products/9999
+REQUEST POST https://fakestoreapi.com/auth/login
+RESPONSE 201 POST https://fakestoreapi.com/auth/login
+REQUEST POST https://fakestoreapi.com/auth/login
+RESPONSE 400 POST https://fakestoreapi.com/auth/login
+REQUEST POST https://fakestoreapi.com/auth/login
+RESPONSE 400 POST https://fakestoreapi.com/auth/login
+REQUEST POST https://fakestoreapi.com/auth/login
+RESPONSE 401 POST https://fakestoreapi.com/auth/login
+REQUEST POST https://fakestoreapi.com/auth/login
+RESPONSE 400 POST https://fakestoreapi.com/auth/login
+REQUEST GET https://fakestoreapi.com/carts
+RESPONSE 200 GET https://fakestoreapi.com/carts
+REQUEST GET https://fakestoreapi.com/carts
+RESPONSE 200 GET https://fakestoreapi.com/carts
+REQUEST GET https://fakestoreapi.com/carts/1
+RESPONSE 200 GET https://fakestoreapi.com/carts/1
+REQUEST GET https://fakestoreapi.com/carts
+RESPONSE 200 GET https://fakestoreapi.com/carts
+REQUEST GET https://fakestoreapi.com/carts
+RESPONSE 200 GET https://fakestoreapi.com/carts
+REQUEST GET https://fakestoreapi.com/carts/user/2
+RESPONSE 200 GET https://fakestoreapi.com/carts/user/2
+REQUEST GET https://fakestoreapi.com/carts
+RESPONSE 200 GET https://fakestoreapi.com/carts
+REQUEST GET https://fakestoreapi.com/carts/user/9999
+RESPONSE 200 GET https://fakestoreapi.com/carts/user/9999
+REQUEST GET https://fakestoreapi.com/carts/1
+RESPONSE 200 GET https://fakestoreapi.com/carts/1
+REQUEST GET https://fakestoreapi.com/carts
+RESPONSE 200 GET https://fakestoreapi.com/carts
+REQUEST GET https://fakestoreapi.com/invalid-endpoint
+RESPONSE 404 GET https://fakestoreapi.com/invalid-endpoint
+REQUEST DELETE https://fakestoreapi.com/products/1
+RESPONSE 200 DELETE https://fakestoreapi.com/products/1
+REQUEST GET https://fakestoreapi.com/products
+RESPONSE 200 GET https://fakestoreapi.com/products
+REQUEST GET https://fakestoreapi.com/products
+RESPONSE 200 GET https://fakestoreapi.com/products
+REQUEST GET https://fakestoreapi.com/products
+RESPONSE 200 GET https://fakestoreapi.com/products
+REQUEST GET https://fakestoreapi.com/products/1
+RESPONSE 200 GET https://fakestoreapi.com/products/1
+REQUEST GET https://fakestoreapi.com/products/categories
+RESPONSE 200 GET https://fakestoreapi.com/products/categories
+REQUEST GET https://fakestoreapi.com/products/category/electronics
+RESPONSE 200 GET https://fakestoreapi.com/products/category/electronics
+REQUEST GET https://fakestoreapi.com/products
+RESPONSE 200 GET https://fakestoreapi.com/products
+REQUEST GET https://fakestoreapi.com/products
+RESPONSE 200 GET https://fakestoreapi.com/products
+REQUEST GET https://fakestoreapi.com/products
+RESPONSE 200 GET https://fakestoreapi.com/products
+REQUEST GET https://fakestoreapi.com/products/category/men's%20clothing
+RESPONSE 200 GET https://fakestoreapi.com/products/category/men's%20clothing
+REQUEST GET https://fakestoreapi.com/products
+RESPONSE 200 GET https://fakestoreapi.com/products
+REQUEST GET https://fakestoreapi.com/products
+RESPONSE 200 GET https://fakestoreapi.com/products
+REQUEST GET https://fakestoreapi.com/products/9999
+RESPONSE 200 GET https://fakestoreapi.com/products/9999
+REQUEST POST https://fakestoreapi.com/auth/login
+RESPONSE 201 POST https://fakestoreapi.com/auth/login
+REQUEST POST https://fakestoreapi.com/auth/login
+RESPONSE 400 POST https://fakestoreapi.com/auth/login
+REQUEST POST https://fakestoreapi.com/auth/login
+RESPONSE 400 POST https://fakestoreapi.com/auth/login
+REQUEST POST https://fakestoreapi.com/auth/login
+RESPONSE 401 POST https://fakestoreapi.com/auth/login
+REQUEST POST https://fakestoreapi.com/auth/login
+RESPONSE 400 POST https://fakestoreapi.com/auth/login
+REQUEST GET https://fakestoreapi.com/carts
+RESPONSE 200 GET https://fakestoreapi.com/carts
+REQUEST GET https://fakestoreapi.com/carts
+RESPONSE 200 GET https://fakestoreapi.com/carts
+REQUEST GET https://fakestoreapi.com/carts/1
+RESPONSE 200 GET https://fakestoreapi.com/carts/1
+REQUEST GET https://fakestoreapi.com/carts
+RESPONSE 200 GET https://fakestoreapi.com/carts
+REQUEST GET https://fakestoreapi.com/carts
+RESPONSE 200 GET https://fakestoreapi.com/carts
+REQUEST GET https://fakestoreapi.com/carts/user/2
+RESPONSE 200 GET https://fakestoreapi.com/carts/user/2
+REQUEST GET https://fakestoreapi.com/carts
+RESPONSE 200 GET https://fakestoreapi.com/carts
+REQUEST GET https://fakestoreapi.com/carts/user/9999
+RESPONSE 200 GET https://fakestoreapi.com/carts/user/9999
+REQUEST GET https://fakestoreapi.com/carts/1
+RESPONSE 200 GET https://fakestoreapi.com/carts/1
+REQUEST GET https://fakestoreapi.com/carts
+RESPONSE 200 GET https://fakestoreapi.com/carts
+REQUEST GET https://fakestoreapi.com/invalid-endpoint
+RESPONSE 404 GET https://fakestoreapi.com/invalid-endpoint
+REQUEST DELETE https://fakestoreapi.com/products/1
+RESPONSE 200 DELETE https://fakestoreapi.com/products/1
+REQUEST GET https://fakestoreapi.com/products
+RESPONSE 200 GET https://fakestoreapi.com/products
+REQUEST GET https://fakestoreapi.com/products
+RESPONSE 200 GET https://fakestoreapi.com/products
+REQUEST GET https://fakestoreapi.com/products
+RESPONSE 200 GET https://fakestoreapi.com/products
+REQUEST GET https://fakestoreapi.com/products/1
+RESPONSE 200 GET https://fakestoreapi.com/products/1
+REQUEST GET https://fakestoreapi.com/products/categories
+RESPONSE 200 GET https://fakestoreapi.com/products/categories
+REQUEST GET https://fakestoreapi.com/products/category/electronics
+RESPONSE 200 GET https://fakestoreapi.com/products/category/electronics
+REQUEST GET https://fakestoreapi.com/products
+RESPONSE 200 GET https://fakestoreapi.com/products
+REQUEST GET https://fakestoreapi.com/products
+RESPONSE 200 GET https://fakestoreapi.com/products
+REQUEST GET https://fakestoreapi.com/products
+RESPONSE 200 GET https://fakestoreapi.com/products
+REQUEST GET https://fakestoreapi.com/products/category/men's%20clothing
+RESPONSE 200 GET https://fakestoreapi.com/products/category/men's%20clothing
+REQUEST GET https://fakestoreapi.com/products
+RESPONSE 200 GET https://fakestoreapi.com/products
+REQUEST GET https://fakestoreapi.com/products
+RESPONSE 200 GET https://fakestoreapi.com/products
+REQUEST GET https://fakestoreapi.com/products/9999
+RESPONSE 200 GET https://fakestoreapi.com/products/9999
+REQUEST POST https://fakestoreapi.com/auth/login
+RESPONSE 201 POST https://fakestoreapi.com/auth/login
+REQUEST POST https://fakestoreapi.com/auth/login
+RESPONSE 400 POST https://fakestoreapi.com/auth/login
+REQUEST POST https://fakestoreapi.com/auth/login
+RESPONSE 400 POST https://fakestoreapi.com/auth/login
+REQUEST POST https://fakestoreapi.com/auth/login
+RESPONSE 401 POST https://fakestoreapi.com/auth/login
+REQUEST POST https://fakestoreapi.com/auth/login
+RESPONSE 400 POST https://fakestoreapi.com/auth/login
+REQUEST GET https://fakestoreapi.com/carts
+RESPONSE 200 GET https://fakestoreapi.com/carts
+REQUEST GET https://fakestoreapi.com/carts
+RESPONSE 200 GET https://fakestoreapi.com/carts
+REQUEST GET https://fakestoreapi.com/carts/1
+RESPONSE 200 GET https://fakestoreapi.com/carts/1
+REQUEST GET https://fakestoreapi.com/carts
+RESPONSE 200 GET https://fakestoreapi.com/carts
+REQUEST GET https://fakestoreapi.com/carts
+RESPONSE 200 GET https://fakestoreapi.com/carts
+REQUEST GET https://fakestoreapi.com/carts/user/2
+RESPONSE 200 GET https://fakestoreapi.com/carts/user/2
+REQUEST GET https://fakestoreapi.com/carts
+RESPONSE 200 GET https://fakestoreapi.com/carts
+REQUEST GET https://fakestoreapi.com/carts/user/9999
+RESPONSE 200 GET https://fakestoreapi.com/carts/user/9999
+REQUEST GET https://fakestoreapi.com/carts/1
+RESPONSE 200 GET https://fakestoreapi.com/carts/1
+REQUEST GET https://fakestoreapi.com/carts
+RESPONSE 200 GET https://fakestoreapi.com/carts
+REQUEST GET https://fakestoreapi.com/invalid-endpoint
+RESPONSE 404 GET https://fakestoreapi.com/invalid-endpoint
+REQUEST DELETE https://fakestoreapi.com/products/1
+RESPONSE 200 DELETE https://fakestoreapi.com/products/1
+REQUEST GET https://fakestoreapi.com/products
+RESPONSE 200 GET https://fakestoreapi.com/products
+REQUEST GET https://fakestoreapi.com/products
+RESPONSE 200 GET https://fakestoreapi.com/products
+REQUEST GET https://fakestoreapi.com/products
+RESPONSE 200 GET https://fakestoreapi.com/products
+REQUEST GET https://fakestoreapi.com/products/1
+RESPONSE 200 GET https://fakestoreapi.com/products/1
+REQUEST GET https://fakestoreapi.com/products/categories
+RESPONSE 200 GET https://fakestoreapi.com/products/categories
+REQUEST GET https://fakestoreapi.com/products/category/electronics
+RESPONSE 200 GET https://fakestoreapi.com/products/category/electronics
+REQUEST GET https://fakestoreapi.com/products
+RESPONSE 200 GET https://fakestoreapi.com/products
+REQUEST GET https://fakestoreapi.com/products
+RESPONSE 200 GET https://fakestoreapi.com/products
+REQUEST GET https://fakestoreapi.com/products
+RESPONSE 200 GET https://fakestoreapi.com/products
+REQUEST GET https://fakestoreapi.com/products/category/men's%20clothing
+RESPONSE 200 GET https://fakestoreapi.com/products/category/men's%20clothing
+REQUEST GET https://fakestoreapi.com/products
+RESPONSE 200 GET https://fakestoreapi.com/products
+REQUEST GET https://fakestoreapi.com/products
+RESPONSE 200 GET https://fakestoreapi.com/products
+REQUEST GET https://fakestoreapi.com/products/9999
+RESPONSE 200 GET https://fakestoreapi.com/products/9999
+REQUEST POST https://fakestoreapi.com/auth/login
+RESPONSE 201 POST https://fakestoreapi.com/auth/login
+REQUEST POST https://fakestoreapi.com/auth/login
+RESPONSE 400 POST https://fakestoreapi.com/auth/login
+REQUEST POST https://fakestoreapi.com/auth/login
+RESPONSE 400 POST https://fakestoreapi.com/auth/login
+REQUEST POST https://fakestoreapi.com/auth/login
+RESPONSE 401 POST https://fakestoreapi.com/auth/login
+REQUEST POST https://fakestoreapi.com/auth/login
+RESPONSE 400 POST https://fakestoreapi.com/auth/login
+REQUEST GET https://fakestoreapi.com/carts
+RESPONSE 200 GET https://fakestoreapi.com/carts
+REQUEST GET https://fakestoreapi.com/carts/1
+RESPONSE 200 GET https://fakestoreapi.com/carts/1
+REQUEST GET https://fakestoreapi.com/carts
+RESPONSE 200 GET https://fakestoreapi.com/carts
+REQUEST GET https://fakestoreapi.com/carts
+RESPONSE 200 GET https://fakestoreapi.com/carts
+REQUEST GET https://fakestoreapi.com/carts/user/2
+RESPONSE 200 GET https://fakestoreapi.com/carts/user/2
+REQUEST GET https://fakestoreapi.com/carts
+RESPONSE 200 GET https://fakestoreapi.com/carts
+REQUEST GET https://fakestoreapi.com/carts/1
+RESPONSE 200 GET https://fakestoreapi.com/carts/1
+REQUEST GET https://fakestoreapi.com/carts/user/9999
+RESPONSE 200 GET https://fakestoreapi.com/carts/user/9999
+REQUEST GET https://fakestoreapi.com/carts
+RESPONSE 200 GET https://fakestoreapi.com/carts
+REQUEST GET https://fakestoreapi.com/invalid-endpoint
+RESPONSE 404 GET https://fakestoreapi.com/invalid-endpoint
+REQUEST DELETE https://fakestoreapi.com/products/1
+RESPONSE 200 DELETE https://fakestoreapi.com/products/1
+REQUEST GET https://fakestoreapi.com/products
+RESPONSE 200 GET https://fakestoreapi.com/products
+REQUEST POST https://fakestoreapi.com/auth/login
+RESPONSE 201 POST https://fakestoreapi.com/auth/login
+REQUEST POST https://fakestoreapi.com/auth/login
+RESPONSE 400 POST https://fakestoreapi.com/auth/login
+REQUEST POST https://fakestoreapi.com/auth/login
+RESPONSE 400 POST https://fakestoreapi.com/auth/login
+REQUEST POST https://fakestoreapi.com/auth/login
+RESPONSE 401 POST https://fakestoreapi.com/auth/login
+REQUEST POST https://fakestoreapi.com/auth/login
+RESPONSE 400 POST https://fakestoreapi.com/auth/login
+REQUEST GET https://fakestoreapi.com/carts
+RESPONSE 200 GET https://fakestoreapi.com/carts
+REQUEST GET https://fakestoreapi.com/carts/1
+RESPONSE 200 GET https://fakestoreapi.com/carts/1
+REQUEST GET https://fakestoreapi.com/carts
+RESPONSE 200 GET https://fakestoreapi.com/carts
+REQUEST GET https://fakestoreapi.com/carts
+RESPONSE 200 GET https://fakestoreapi.com/carts
+REQUEST GET https://fakestoreapi.com/carts/user/2
+RESPONSE 200 GET https://fakestoreapi.com/carts/user/2
+REQUEST GET https://fakestoreapi.com/carts
+RESPONSE 200 GET https://fakestoreapi.com/carts
+REQUEST GET https://fakestoreapi.com/carts/1
+RESPONSE 200 GET https://fakestoreapi.com/carts/1
+REQUEST GET https://fakestoreapi.com/carts/user/9999
+RESPONSE 200 GET https://fakestoreapi.com/carts/user/9999
+REQUEST GET https://fakestoreapi.com/carts
+RESPONSE 200 GET https://fakestoreapi.com/carts
+REQUEST GET https://fakestoreapi.com/invalid-endpoint
+RESPONSE 404 GET https://fakestoreapi.com/invalid-endpoint
+REQUEST DELETE https://fakestoreapi.com/products/1
+RESPONSE 200 DELETE https://fakestoreapi.com/products/1
+REQUEST GET https://fakestoreapi.com/products
+RESPONSE 200 GET https://fakestoreapi.com/products
+REQUEST POST https://fakestoreapi.com/auth/login
+RESPONSE 201 POST https://fakestoreapi.com/auth/login
+REQUEST POST https://fakestoreapi.com/auth/login
+RESPONSE 400 POST https://fakestoreapi.com/auth/login
+REQUEST POST https://fakestoreapi.com/auth/login
+RESPONSE 400 POST https://fakestoreapi.com/auth/login
+REQUEST POST https://fakestoreapi.com/auth/login
+RESPONSE 401 POST https://fakestoreapi.com/auth/login
+REQUEST POST https://fakestoreapi.com/auth/login
+RESPONSE 400 POST https://fakestoreapi.com/auth/login
+REQUEST GET https://fakestoreapi.com/carts
+RESPONSE 200 GET https://fakestoreapi.com/carts
+REQUEST GET https://fakestoreapi.com/carts/1
+RESPONSE 200 GET https://fakestoreapi.com/carts/1
+REQUEST GET https://fakestoreapi.com/carts
+RESPONSE 200 GET https://fakestoreapi.com/carts
+REQUEST GET https://fakestoreapi.com/carts
+RESPONSE 200 GET https://fakestoreapi.com/carts
+REQUEST GET https://fakestoreapi.com/carts/user/2
+RESPONSE 200 GET https://fakestoreapi.com/carts/user/2
+REQUEST GET https://fakestoreapi.com/carts
+RESPONSE 200 GET https://fakestoreapi.com/carts
+REQUEST GET https://fakestoreapi.com/carts/1
+RESPONSE 200 GET https://fakestoreapi.com/carts/1
+REQUEST GET https://fakestoreapi.com/carts/user/9999
+RESPONSE 200 GET https://fakestoreapi.com/carts/user/9999
+REQUEST GET https://fakestoreapi.com/carts
+RESPONSE 200 GET https://fakestoreapi.com/carts
+REQUEST GET https://fakestoreapi.com/invalid-endpoint
+RESPONSE 404 GET https://fakestoreapi.com/invalid-endpoint
+REQUEST DELETE https://fakestoreapi.com/products/1
+RESPONSE 200 DELETE https://fakestoreapi.com/products/1
+REQUEST GET https://fakestoreapi.com/products
+RESPONSE 200 GET https://fakestoreapi.com/products
+REQUEST POST https://fakestoreapi.com/auth/login
+RESPONSE 201 POST https://fakestoreapi.com/auth/login
+REQUEST POST https://fakestoreapi.com/auth/login
+RESPONSE 400 POST https://fakestoreapi.com/auth/login
+REQUEST POST https://fakestoreapi.com/auth/login
+RESPONSE 400 POST https://fakestoreapi.com/auth/login
+REQUEST POST https://fakestoreapi.com/auth/login
+RESPONSE 401 POST https://fakestoreapi.com/auth/login
+REQUEST POST https://fakestoreapi.com/auth/login
+RESPONSE 400 POST https://fakestoreapi.com/auth/login
+REQUEST GET https://fakestoreapi.com/carts
+RESPONSE 200 GET https://fakestoreapi.com/carts
+REQUEST GET https://fakestoreapi.com/carts/1
+RESPONSE 200 GET https://fakestoreapi.com/carts/1
+REQUEST GET https://fakestoreapi.com/carts
+RESPONSE 200 GET https://fakestoreapi.com/carts
+REQUEST GET https://fakestoreapi.com/carts
+RESPONSE 200 GET https://fakestoreapi.com/carts
+REQUEST GET https://fakestoreapi.com/carts/user/2
+RESPONSE 200 GET https://fakestoreapi.com/carts/user/2
+REQUEST GET https://fakestoreapi.com/carts
+RESPONSE 200 GET https://fakestoreapi.com/carts
+REQUEST GET https://fakestoreapi.com/carts/1
+RESPONSE 200 GET https://fakestoreapi.com/carts/1
+REQUEST GET https://fakestoreapi.com/carts/user/9999
+RESPONSE 200 GET https://fakestoreapi.com/carts/user/9999
+REQUEST GET https://fakestoreapi.com/carts
+RESPONSE 200 GET https://fakestoreapi.com/carts
+REQUEST GET https://fakestoreapi.com/invalid-endpoint
+RESPONSE 404 GET https://fakestoreapi.com/invalid-endpoint
+REQUEST DELETE https://fakestoreapi.com/products/1
+RESPONSE 200 DELETE https://fakestoreapi.com/products/1
+REQUEST GET https://fakestoreapi.com/products
+RESPONSE 200 GET https://fakestoreapi.com/products
+REQUEST GET https://fakestoreapi.com/products
+RESPONSE 200 GET https://fakestoreapi.com/products
+REQUEST GET https://fakestoreapi.com/products
+RESPONSE 200 GET https://fakestoreapi.com/products
+REQUEST GET https://fakestoreapi.com/products
+RESPONSE 200 GET https://fakestoreapi.com/products
+REQUEST GET https://fakestoreapi.com/products/1
+RESPONSE 200 GET https://fakestoreapi.com/products/1
+REQUEST GET https://fakestoreapi.com/products/2
+RESPONSE 200 GET https://fakestoreapi.com/products/2
+REQUEST GET https://fakestoreapi.com/products/categories
+RESPONSE 200 GET https://fakestoreapi.com/products/categories
+REQUEST GET https://fakestoreapi.com/products/category/electronics
+RESPONSE 200 GET https://fakestoreapi.com/products/category/electronics
+REQUEST GET https://fakestoreapi.com/products
+RESPONSE 200 GET https://fakestoreapi.com/products
+REQUEST GET https://fakestoreapi.com/products
+RESPONSE 200 GET https://fakestoreapi.com/products
+REQUEST GET https://fakestoreapi.com/products
+RESPONSE 200 GET https://fakestoreapi.com/products
+REQUEST GET https://fakestoreapi.com/products/category/men's%20clothing
+RESPONSE 200 GET https://fakestoreapi.com/products/category/men's%20clothing
+REQUEST GET https://fakestoreapi.com/products
+RESPONSE 200 GET https://fakestoreapi.com/products
+REQUEST GET https://fakestoreapi.com/products
+RESPONSE 200 GET https://fakestoreapi.com/products
+REQUEST GET https://fakestoreapi.com/products/9999
+RESPONSE 200 GET https://fakestoreapi.com/products/9999

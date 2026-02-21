@@ -1,0 +1,21 @@
+{
+  "type": "object",
+  "required": ["id", "userId", "date", "products"],
+  "properties": {
+    "id": { "type": "integer" },
+    "userId": { "type": "integer" },
+    "date": { "type": "string" },
+    "products": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["productId", "quantity"],
+        "properties": {
+          "productId": { "type": "integer" },
+          "quantity": { "type": "integer" }
+        }
+      }
+    }
+  }
+}
